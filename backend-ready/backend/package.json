@@ -1,0 +1,20 @@
+{
+  "name": "juntaflow-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "probar:db": "node --env-file=../.env db/probar-db.js",
+    "probar:transcripcion": "node --env-file=../.env transcripcion/probar-real.js",
+    "probar:ia": "node --env-file=../.env procesar/probar-ia.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-lambda": "^3.600.0",
+    "@aws-sdk/client-s3": "^3.600.0",
+    "@aws-sdk/client-transcribe": "^3.600.0",
+    "@supabase/supabase-js": "^2.45.0",
+    "openai": "^7.23.0",
+    "zod": "^4.6.5"
+  }
+}

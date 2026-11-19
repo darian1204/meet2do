@@ -1,0 +1,5 @@
+allowBuilds:
+  sharp: false
+  unrs-resolver: false
+# node_modules sin enlaces simbolicos: Amplify empaqueta mejor el servidor de Next asi
+nodeLinker: hoisted
